@@ -1,0 +1,223 @@
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "PONDOK PESANTREN SALAF DARUL MUTTAQIEN Karangwuni*" }, "geometry": { "type": "Point", "coordinates": [ 110.3134041, -7.3765536, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Mukhajirin" }, "geometry": { "type": "Point", "coordinates": [ 110.3339193, -7.3967294, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid al ihsan" }, "geometry": { "type": "Point", "coordinates": [ 110.3339405, -7.3963826, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid mujahidim" }, "geometry": { "type": "Point", "coordinates": [ 110.3323922, -7.3983871, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al ihsan" }, "geometry": { "type": "Point", "coordinates": [ 110.3298731, -7.3990406, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid jami baitulmukhlihimn" }, "geometry": { "type": "Point", "coordinates": [ 110.3287265, -7.3991877, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Dusun Semampiran" }, "geometry": { "type": "Point", "coordinates": [ 110.3280944, -7.4002162, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Kepala Desa Banaran" }, "geometry": { "type": "Point", "coordinates": [ 110.3326715, -7.3970335, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Sekre NU" }, "geometry": { "type": "Point", "coordinates": [ 110.333039, -7.3959732, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pom Mini" }, "geometry": { "type": "Point", "coordinates": [ 110.3331483, -7.3956023, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "KB-TK Darul Falah" }, "geometry": { "type": "Point", "coordinates": [ 110.3353766, -7.3961852, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK PGRI viii Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3325905, -7.3969033, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Prakter Dokter Banaran" }, "geometry": { "type": "Point", "coordinates": [ 110.3320943, -7.3933228, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "MI" }, "geometry": { "type": "Point", "coordinates": [ 110.3398163, -7.3907972, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SDN Banaran" }, "geometry": { "type": "Point", "coordinates": [ 110.3331314, -7.3973424, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPA dan MI" }, "geometry": { "type": "Point", "coordinates": [ 110.3398025, -7.3911552, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "posyandu dusun semirang" }, "geometry": { "type": "Point", "coordinates": [ 110.327971, -7.4002382, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "posyandu dusun pendem" }, "geometry": { "type": "Point", "coordinates": [ 110.3396166, -7.3917468, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "posyandu Banyusari" }, "geometry": { "type": "Point", "coordinates": [ 110.2983027, -7.367923, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Dusun Ketitang" }, "geometry": { "type": "Point", "coordinates": [ 110.287429, -7.3740966, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "posyandu jantur" }, "geometry": { "type": "Point", "coordinates": [ 110.2951374, -7.3702228, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "posyandu kalitejo" }, "geometry": { "type": "Point", "coordinates": [ 110.300439, -7.3665354, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "posyandu karangmuni kalipucang" }, "geometry": { "type": "Point", "coordinates": [ 110.3136859, -7.3765758, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ" }, "geometry": { "type": "Point", "coordinates": [ 110.3013733, -7.3763534, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ Darul Hikmah" }, "geometry": { "type": "Point", "coordinates": [ 110.3141325, -7.3766596, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ Roudhlotul Jannah" }, "geometry": { "type": "Point", "coordinates": [ 110.3017234, -7.3662033, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu" }, "geometry": { "type": "Point", "coordinates": [ 110.27396, -7.3804442, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu dusun kalikuto" }, "geometry": { "type": "Point", "coordinates": [ 110.2768179, -7.3778781, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Mekarsari 2" }, "geometry": { "type": "Point", "coordinates": [ 110.2909191, -7.3774594, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu ngencek RT 12" }, "geometry": { "type": "Point", "coordinates": [ 110.2805067, -7.3760489, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Sd KALIKUTO" }, "geometry": { "type": "Point", "coordinates": [ 110.2729767, -7.3833145, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD N Banyusari" }, "geometry": { "type": "Point", "coordinates": [ 110.2983438, -7.375183, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SDN Kayupuring" }, "geometry": { "type": "Point", "coordinates": [ 110.2876986, -7.382297, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SMk Islam sudiman grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.2801907, -7.3827782, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Smk islam sudirman" }, "geometry": { "type": "Point", "coordinates": [ 110.2912493, -7.3796431, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SMA N 2 Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.2757187, -7.3825531, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG" }, "geometry": { "type": "Point", "coordinates": [ 110.2931634, -7.3790122, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG" }, "geometry": { "type": "Point", "coordinates": [ 110.2746807, -7.3834832, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG BANYUSARI 002" }, "geometry": { "type": "Point", "coordinates": [ 110.3020459, -7.3737492, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Tk Pertiwi Banyusari" }, "geometry": { "type": "Point", "coordinates": [ 110.2981588, -7.3747783, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ dan PKK" }, "geometry": { "type": "Point", "coordinates": [ 110.2798403, -7.3761231, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPS3R" }, "geometry": { "type": "Point", "coordinates": [ 110.2775993, -7.3753143, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPS3R" }, "geometry": { "type": "Point", "coordinates": [ 110.2961435, -7.3778138, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "ponpes Al barokah" }, "geometry": { "type": "Point", "coordinates": [ 110.2708529, -7.3828848, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Ponpes" }, "geometry": { "type": "Point", "coordinates": [ 110.2877455, -7.3744078, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Mi maarif jantur" }, "geometry": { "type": "Point", "coordinates": [ 110.2974771, -7.3706812, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Mi maarif 3 Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3174275, -7.3769214, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Mi  Al Iman Kalikuto" }, "geometry": { "type": "Point", "coordinates": [ 110.2785952, -7.3783252, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid roudhotul jannah" }, "geometry": { "type": "Point", "coordinates": [ 110.2987321, -7.3675311, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "masjid Kalikuto" }, "geometry": { "type": "Point", "coordinates": [ 110.2745302, -7.3828547, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "masjid jamie alfatah" }, "geometry": { "type": "Point", "coordinates": [ 110.2928405, -7.3768178, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Jami'almudjtahidin" }, "geometry": { "type": "Point", "coordinates": [ 110.2966707, -7.371247, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Banyusari" }, "geometry": { "type": "Point", "coordinates": [ 110.3000765, -7.3738174, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Baiturrahman" }, "geometry": { "type": "Point", "coordinates": [ 110.3007904, -7.3757747, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Baitul Muttaqin" }, "geometry": { "type": "Point", "coordinates": [ 110.2786191, -7.380223, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "masjid baitul mutaqin" }, "geometry": { "type": "Point", "coordinates": [ 110.3176423, -7.3767783, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Almutaqin" }, "geometry": { "type": "Point", "coordinates": [ 110.2795835, -7.3756825, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "masjid Alhuda" }, "geometry": { "type": "Point", "coordinates": [ 110.2904996, -7.3775884, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al mutaqin" }, "geometry": { "type": "Point", "coordinates": [ 110.3067932, -7.3772064, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid al mudjtahidin" }, "geometry": { "type": "Point", "coordinates": [ 110.2875361, -7.3743603, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kb Insan Robbani Mulia" }, "geometry": { "type": "Point", "coordinates": [ 110.2783264, -7.3775445, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Muslimat" }, "geometry": { "type": "Point", "coordinates": [ 110.2755866, -7.3791254, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Desa Kalikuto" }, "geometry": { "type": "Point", "coordinates": [ 110.2755491, -7.3794307, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Desa" }, "geometry": { "type": "Point", "coordinates": [ 110.3003885, -7.3733172, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ Baitussalam" }, "geometry": { "type": "Point", "coordinates": [ 110.3222837, -7.357025, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid baitussalam" }, "geometry": { "type": "Point", "coordinates": [ 110.3222922, -7.3567475, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al muttaqin" }, "geometry": { "type": "Point", "coordinates": [ 110.3208322, -7.3574815, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Muttafifin" }, "geometry": { "type": "Point", "coordinates": [ 110.3208059, -7.3577253, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Mi maarif Sidogede" }, "geometry": { "type": "Point", "coordinates": [ 110.3217254, -7.3583458, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK" }, "geometry": { "type": "Point", "coordinates": [ 110.3057711, -7.3611602, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD" }, "geometry": { "type": "Point", "coordinates": [ 110.3065827, -7.3609957, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPS" }, "geometry": { "type": "Point", "coordinates": [ 110.3085264, -7.3640555, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor KADES" }, "geometry": { "type": "Point", "coordinates": [ 110.3085594, -7.3628427, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD N Sumurarum" }, "geometry": { "type": "Point", "coordinates": [ 110.3242647, -7.3808703, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK Pertiwi VI Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3248028, -7.3804827, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK Sekar Wangi" }, "geometry": { "type": "Point", "coordinates": [ 110.3257654, -7.3840624, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "PAUD TK IT Ananda" }, "geometry": { "type": "Point", "coordinates": [ 110.3354127, -7.3858273, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SMP Negeri 2 Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3318266, -7.3820252, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD An Nahdliyyah" }, "geometry": { "type": "Point", "coordinates": [ 110.3304276, -7.3812139, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK An Nahdliyyah" }, "geometry": { "type": "Point", "coordinates": [ 110.3304694, -7.3813959, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "MIM Ma'arif Sumurarum" }, "geometry": { "type": "Point", "coordinates": [ 110.310953, -7.3835731, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Bergunia Dusun Kwijilan Pampung" }, "geometry": { "type": "Point", "coordinates": [ 110.3350437, -7.3859183, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Lili Dusun Kalisalak" }, "geometry": { "type": "Point", "coordinates": [ 110.3315565, -7.3811622, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Bougenville Dusun Purwogondo" }, "geometry": { "type": "Point", "coordinates": [ 110.3098076, -7.3842087, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Latulip Dusun Manggung" }, "geometry": { "type": "Point", "coordinates": [ 110.318051, -7.3806076, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Anggrek Dusun Kruwet" }, "geometry": { "type": "Point", "coordinates": [ 110.3286341, -7.3871019, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pos Kesehatan Desa Sumurarum" }, "geometry": { "type": "Point", "coordinates": [ 110.3249115, -7.3805208, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Ittihad Dusun Kruwet" }, "geometry": { "type": "Point", "coordinates": [ 110.3293688, -7.3872484, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD Unggulan 20 Sumurarum" }, "geometry": { "type": "Point", "coordinates": [ 110.3254043, -7.3848642, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Nasrulloh" }, "geometry": { "type": "Point", "coordinates": [ 110.3255113, -7.3836174, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Assafinatul Muttaqin" }, "geometry": { "type": "Point", "coordinates": [ 110.3355659, -7.3881817, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid An Nur Galaxy Mansion" }, "geometry": { "type": "Point", "coordinates": [ 110.3312625, -7.3783805, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ Abidzar" }, "geometry": { "type": "Point", "coordinates": [ 110.3312126, -7.3816481, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Abidzar Alghifari" }, "geometry": { "type": "Point", "coordinates": [ 110.331206, -7.3815998, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Baitul Muta'abidin Sumur Bandung" }, "geometry": { "type": "Point", "coordinates": [ 110.3256473, -7.3794148, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Aljahidin" }, "geometry": { "type": "Point", "coordinates": [ 110.3178425, -7.3806142, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ Miftakhul Ulum" }, "geometry": { "type": "Point", "coordinates": [ 110.3194123, -7.3802175, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Rodhotul Mutqien Purwogondo" }, "geometry": { "type": "Point", "coordinates": [ 110.3101032, -7.3837344, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid An Nida" }, "geometry": { "type": "Point", "coordinates": [ 110.3347031, -7.3859693, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koperasi Desa Sumurarum" }, "geometry": { "type": "Point", "coordinates": [ 110.3310972, -7.3812135, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG Sumurarum Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.32786, -7.3803953, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Desa Sumurarum" }, "geometry": { "type": "Point", "coordinates": [ 110.3240083, -7.3805887, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu Mawar" }, "geometry": { "type": "Point", "coordinates": [ 110.3256877, -7.3837992, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "KB An Nahdliyyah" }, "geometry": { "type": "Point", "coordinates": [ 110.3304827, -7.3813846, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "PAUD Sekar Wangi" }, "geometry": { "type": "Point", "coordinates": [ 110.3257984, -7.3840786, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Hidayah" }, "geometry": { "type": "Point", "coordinates": [ 110.3256394, -7.3734116, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Praktik Dokter" }, "geometry": { "type": "Point", "coordinates": [ 110.3322052, -7.3740039, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Mukarromah" }, "geometry": { "type": "Point", "coordinates": [ 110.3318711, -7.3733907, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Hidayat" }, "geometry": { "type": "Point", "coordinates": [ 110.3243052, -7.3788621, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Darul Hikmah" }, "geometry": { "type": "Point", "coordinates": [ 110.3240057, -7.3743012, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "KB Tunas Nusantara" }, "geometry": { "type": "Point", "coordinates": [ 110.3204666, -7.3711904, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD IT AT-TAQWA" }, "geometry": { "type": "Point", "coordinates": [ 110.3209351, -7.3722822, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Nur Yassin" }, "geometry": { "type": "Point", "coordinates": [ 110.3277431, -7.3709222, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "RSUD CANDI UMBUL" }, "geometry": { "type": "Point", "coordinates": [ 110.3315099, -7.3692647, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Notaris" }, "geometry": { "type": "Point", "coordinates": [ 110.3087566, -7.3699955, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Advokat Yudhistira" }, "geometry": { "type": "Point", "coordinates": [ 110.3069752, -7.3696313, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Pelayanan Sub Unit Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3226871, -7.369389, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor KUA" }, "geometry": { "type": "Point", "coordinates": [ 110.3204672, -7.3699213, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Hukum Jallu" }, "geometry": { "type": "Point", "coordinates": [ 110.3199411, -7.3695523, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor PLN" }, "geometry": { "type": "Point", "coordinates": [ 110.3101656, -7.3707648, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koramil" }, "geometry": { "type": "Point", "coordinates": [ 110.3296423, -7.3775147, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pasar Hewan" }, "geometry": { "type": "Point", "coordinates": [ 110.3288432, -7.3684803, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koperasi" }, "geometry": { "type": "Point", "coordinates": [ 110.326968, -7.3673166, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Potong Rambut Udin" }, "geometry": { "type": "Point", "coordinates": [ 110.3141738, -7.3704616, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPBU" }, "geometry": { "type": "Point", "coordinates": [ 110.3128805, -7.3706185, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Notaris Nana Mariana" }, "geometry": { "type": "Point", "coordinates": [ 110.307257, -7.3715087, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koperasi" }, "geometry": { "type": "Point", "coordinates": [ 110.3252669, -7.3723603, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koperasi Desa Merah Putih" }, "geometry": { "type": "Point", "coordinates": [ 110.3251469, -7.377993, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koperasi Simpan Pinjam Al Huda" }, "geometry": { "type": "Point", "coordinates": [ 110.3263548, -7.3695421, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pasar Umum Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3264527, -7.3716305, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Pos" }, "geometry": { "type": "Point", "coordinates": [ 110.3238304, -7.3715468, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Kepala Desa Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3222228, -7.3707471, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Praktik Dokter Gigi April" }, "geometry": { "type": "Point", "coordinates": [ 110.3176901, -7.3703428, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "KB Qurrotul A'ini" }, "geometry": { "type": "Point", "coordinates": [ 110.3173911, -7.3648805, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pondok Pesantren At Taqwa" }, "geometry": { "type": "Point", "coordinates": [ 110.3178108, -7.3664909, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD NEGERI GRABAG 3" }, "geometry": { "type": "Point", "coordinates": [ 110.3064677, -7.3705571, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pondok Pesantren Ar Rahmah" }, "geometry": { "type": "Point", "coordinates": [ 110.3189291, -7.3694603, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "MI MAARIF GRABAG KAMPUS 1" }, "geometry": { "type": "Point", "coordinates": [ 110.3181542, -7.3694164, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "MI maarif Grabag Kampus 2" }, "geometry": { "type": "Point", "coordinates": [ 110.3178376, -7.3695088, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "MTS Negeri 4 Magelang" }, "geometry": { "type": "Point", "coordinates": [ 110.3166698, -7.3708298, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SMAN 1 GRABAG" }, "geometry": { "type": "Point", "coordinates": [ 110.3059598, -7.3710297, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "MI Maarif Grabag 2" }, "geometry": { "type": "Point", "coordinates": [ 110.3258816, -7.3759886, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pondok Pesantren Bina Madani" }, "geometry": { "type": "Point", "coordinates": [ 110.3280641, -7.3763381, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pondok Pesantren Bina Madani" }, "geometry": { "type": "Point", "coordinates": [ 110.3280243, -7.376123, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SMA Islam Sudirman Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3294535, -7.3773444, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK Permata Hati" }, "geometry": { "type": "Point", "coordinates": [ 110.325382, -7.3741792, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "KB Permata Hati" }, "geometry": { "type": "Point", "coordinates": [ 110.3252217, -7.3746129, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPA" }, "geometry": { "type": "Point", "coordinates": [ 110.3188055, -7.3584315, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SDN 1 Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3246115, -7.3710154, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Ponpes Umi Bashroh" }, "geometry": { "type": "Point", "coordinates": [ 110.3229428, -7.3708409, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SMP N 1 GRABAG" }, "geometry": { "type": "Point", "coordinates": [ 110.3200557, -7.3706957, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pondok Bersalin Zhafira" }, "geometry": { "type": "Point", "coordinates": [ 110.3235944, -7.3690794, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Klinik PKU Muhammadiyah" }, "geometry": { "type": "Point", "coordinates": [ 110.3227505, -7.37015, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Praktik Dokter Salsabila Resaputri" }, "geometry": { "type": "Point", "coordinates": [ 110.3165642, -7.3700799, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Praktik Bidan" }, "geometry": { "type": "Point", "coordinates": [ 110.3259312, -7.375733, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Klinik Gumuk Walik Medika" }, "geometry": { "type": "Point", "coordinates": [ 110.3271903, -7.3721909, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Praktik Dokter Rafi Ardian" }, "geometry": { "type": "Point", "coordinates": [ 110.3190058, -7.3705133, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Praktik Bidan Sholikhatun" }, "geometry": { "type": "Point", "coordinates": [ 110.3185423, -7.3701704, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Kepala Desa Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3204322, -7.3709398, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Mustaqim" }, "geometry": { "type": "Point", "coordinates": [ 110.3188483, -7.3679557, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Baitul Awwabin" }, "geometry": { "type": "Point", "coordinates": [ 110.3166439, -7.3644855, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Fitrah" }, "geometry": { "type": "Point", "coordinates": [ 110.3250251, -7.3699705, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Ar Rohmah" }, "geometry": { "type": "Point", "coordinates": [ 110.3187805, -7.3694525, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Mubarok" }, "geometry": { "type": "Point", "coordinates": [ 110.3177851, -7.369706, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kapel Santo Yusuf Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3254743, -7.3779567, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Umar bin Khattab" }, "geometry": { "type": "Point", "coordinates": [ 110.3252809, -7.3709063, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Muqorrobien" }, "geometry": { "type": "Point", "coordinates": [ 110.3200254, -7.3701419, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Polsek Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3238048, -7.369112, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Ponpes Al Falah" }, "geometry": { "type": "Point", "coordinates": [ 110.320169, -7.3688557, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor UPTD Pemeliharaan Jalan dan Irigasi" }, "geometry": { "type": "Point", "coordinates": [ 110.3210176, -7.3689688, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Praktik Dokter Yesi Idha Marta" }, "geometry": { "type": "Point", "coordinates": [ 110.321858, -7.3685249, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Hidayah" }, "geometry": { "type": "Point", "coordinates": [ 110.3221547, -7.3689932, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor PWRI" }, "geometry": { "type": "Point", "coordinates": [ 110.3205168, -7.3687386, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "PPTQ Al Falah" }, "geometry": { "type": "Point", "coordinates": [ 110.3198595, -7.3687638, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG" }, "geometry": { "type": "Point", "coordinates": [ 110.3249971, -7.3673507, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Paud Al Ihsan" }, "geometry": { "type": "Point", "coordinates": [ 110.3177287, -7.3645797, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pondok Pesantren Al Kautsar" }, "geometry": { "type": "Point", "coordinates": [ 110.3202261, -7.3649903, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ Al-Hikmah" }, "geometry": { "type": "Point", "coordinates": [ 110.3156342, -7.3696113, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SMP Islam Sarbini Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3133031, -7.3678484, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Pondok Pesantren Al I’Thisom" }, "geometry": { "type": "Point", "coordinates": [ 110.3165144, -7.3691045, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Kecamatan Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3206738, -7.36899, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid At taqwa" }, "geometry": { "type": "Point", "coordinates": [ 110.3207221, -7.3722464, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "potong rambut" }, "geometry": { "type": "Point", "coordinates": [ 110.3384707, -7.3843608, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK PERTIWI GRABAG" }, "geometry": { "type": "Point", "coordinates": [ 110.3364992, -7.3688824, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koperasi Simpan Pinjam TAM Syariah" }, "geometry": { "type": "Point", "coordinates": [ 110.3298346, -7.3773872, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Potong Rambut Edy" }, "geometry": { "type": "Point", "coordinates": [ 110.3296729, -7.3768714, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Koperasi Pegawai Republik Indonesia “Mekar”" }, "geometry": { "type": "Point", "coordinates": [ 110.3293121, -7.375768, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Potong Rambut Acak" }, "geometry": { "type": "Point", "coordinates": [ 110.329603, -7.376407, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu" }, "geometry": { "type": "Point", "coordinates": [ 110.3453901, -7.3865364, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu" }, "geometry": { "type": "Point", "coordinates": [ 110.3333922, -7.3782882, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu" }, "geometry": { "type": "Point", "coordinates": [ 110.3353701, -7.370345, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu" }, "geometry": { "type": "Point", "coordinates": [ 110.3500835, -7.3880374, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "posyandu bougenville" }, "geometry": { "type": "Point", "coordinates": [ 110.3461883, -7.3906427, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "praktek dokter rafiqah hasanah" }, "geometry": { "type": "Point", "coordinates": [ 110.3410482, -7.3873577, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPS" }, "geometry": { "type": "Point", "coordinates": [ 110.3392813, -7.3851513, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG Pesona Bumi Nusantara" }, "geometry": { "type": "Point", "coordinates": [ 110.3409473, -7.3872529, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "kantor kepala desa ngasinan" }, "geometry": { "type": "Point", "coordinates": [ 110.338217, -7.3836152, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG KLETERAN" }, "geometry": { "type": "Point", "coordinates": [ 110.3377485, -7.3680923, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Korwil Dinas Pendidikan Kec. Grabag" }, "geometry": { "type": "Point", "coordinates": [ 110.3293595, -7.375452, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Kantor Kepala Desa Kleteran" }, "geometry": { "type": "Point", "coordinates": [ 110.3293704, -7.3755999, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "ponpes darul irsyad" }, "geometry": { "type": "Point", "coordinates": [ 110.3454573, -7.3835536, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TPQ AL FALAH" }, "geometry": { "type": "Point", "coordinates": [ 110.345671, -7.3865539, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "paud" }, "geometry": { "type": "Point", "coordinates": [ 110.3381345, -7.3820626, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK ILMI AL HUDA" }, "geometry": { "type": "Point", "coordinates": [ 110.3457102, -7.3911253, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD N Ngasinan 2" }, "geometry": { "type": "Point", "coordinates": [ 110.3437274, -7.3889552, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD N NGASINAN 1" }, "geometry": { "type": "Point", "coordinates": [ 110.3378782, -7.3834025, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK PERTIWI IV GRABAG" }, "geometry": { "type": "Point", "coordinates": [ 110.3375769, -7.3833918, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "ponpes sunan geseng" }, "geometry": { "type": "Point", "coordinates": [ 110.335908, -7.3700487, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD N KLETERAN 3" }, "geometry": { "type": "Point", "coordinates": [ 110.3366722, -7.3688217, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "MTS MAARIF 3 GRABAG" }, "geometry": { "type": "Point", "coordinates": [ 110.3379724, -7.3703972, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "ponpes al quran sunan geseng" }, "geometry": { "type": "Point", "coordinates": [ 110.3361484, -7.3696771, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "TK PGRI III Paingan" }, "geometry": { "type": "Point", "coordinates": [ 110.3295468, -7.3757291, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SD N 1 Kleteran" }, "geometry": { "type": "Point", "coordinates": [ 110.329635, -7.3760462, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Jami Baitul Mustaqim" }, "geometry": { "type": "Point", "coordinates": [ 110.3458108, -7.3864477, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Istiqomah" }, "geometry": { "type": "Point", "coordinates": [ 110.3491755, -7.3876847, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Huda" }, "geometry": { "type": "Point", "coordinates": [ 110.3503917, -7.3887051, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid Al Ikhlas" }, "geometry": { "type": "Point", "coordinates": [ 110.3392162, -7.3828431, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "masjid jami al huda" }, "geometry": { "type": "Point", "coordinates": [ 110.3457694, -7.391024, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "masjid jami al karim candi kulon" }, "geometry": { "type": "Point", "coordinates": [ 110.3414439, -7.3874218, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Masjid at taqwa Janggelan" }, "geometry": { "type": "Point", "coordinates": [ 110.3328768, -7.377736, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPPG Sidogede" }, "geometry": { "type": "Point", "coordinates": [ 110.3278873, -7.361495, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "SPBU" }, "geometry": { "type": "Point", "coordinates": [ 110.324686, -7.3621223, 0.0 ] } }
+{ "type": "Feature", "properties": { "NAMA_OBJEK": "Posyandu" }, "geometry": { "type": "Point", "coordinates": [ 110.3204129, -7.358607, 0.0 ] } }
